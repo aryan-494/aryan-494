@@ -33,7 +33,7 @@ The problem: keep multiple clients consistent when they disconnect mid-session, 
 
 ---
 
-### [StudyNotion](https://github.com/aryan-494/Edtech-platform)
+### [CodeNest](https://github.com/aryan-494/Edtech-platform)
 *Multi-role EdTech platform with course management and payment flows.*
 
 - **Authorization at the route layer:** access decisions are made before business logic runs, preventing privilege escalation by design.
