@@ -1,5 +1,5 @@
 # Aryan Mishra
-**Backend engineer. Real-time systems. Data consistency. Offline-first architecture.**
+**Software developer. Real-time systems. Data consistency. Offline-first architecture.**
 
 ---
 
