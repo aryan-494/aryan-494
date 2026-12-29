@@ -4,7 +4,7 @@
 
 I build backends in **TypeScript and Python**. My recent projects tackle two problems I care about — tracing AI answers back to their sources and keeping shared work in sync when connections drop.
 
-I’m a **2027 Electrical Engineering undergraduate** at MITS-DU, Gwalior, and a former backend intern at **HouseFolks**. I’m open to backend and software engineering roles.
+I’m a **2027 B.Tech undergraduate** at MITS-DU, Gwalior, and a former backend intern at **HouseFolks**. I’m open to backend and software engineering roles.
 
 ## Selected projects
 
@@ -65,7 +65,7 @@ I used execution plans to identify slow PostgreSQL and MongoDB reads, added comp
 
 ## Beyond the projects
 
-I’ve solved **[500+ LeetCode problems](https://leetcode.com/u/aryan-494/)**, primarily in C++. I also won a college hackathon and led a six-person team to the college round of Smart India Hackathon 2025.
+I’ve solved **[400+ LeetCode problems](https://leetcode.com/u/aryan-494/)**, primarily in C++. I also won a college hackathon and led a six-person team to the college round of Smart India Hackathon 2025.
 
 ## Contribution activity
 
