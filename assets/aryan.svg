@@ -1,0 +1,25 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 294" width="1200" height="294" role="img" aria-labelledby="title">
+<title id="title">Aryan Mishra — Backend Engineer · Real-time systems and AI retrieval</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#081426"/><stop offset="1" stop-color="#102e40"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#89cbd7" opacity=".24"/></pattern>
+<g id="point"><circle r="10" fill="#0e2436" stroke="#6cdace" stroke-width="2"/><circle r="4" fill="#87eadb"/></g>
+<path id="route" d="M684 147H756Q770 147 780 137L834 83Q844 73 858 73H936Q950 73 960 83L1014 137Q1024 147 1038 147H1160"/>
+</defs>
+<rect width="1200" height="294" rx="18" fill="url(#bg)"/>
+<rect x="660" width="540" height="294" rx="18" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif">
+<path stroke="#f8c478" stroke-width="4" d="M58 61H100"/>
+<text x="119" y="69" fill="#f8c478" font-size="23" font-weight="bold" letter-spacing="4">BACKEND ENGINEER</text>
+<text x="53" y="170" fill="#fafaf5" font-weight="bold" font-size="94" letter-spacing="-4">Aryan Mishra</text>
+<text x="58" y="231" fill="#bcd5e4" font-size="31">Real-time systems &amp; AI retrieval</text>
+</g>
+<g fill="none" stroke="#538297" stroke-width="3">
+<path d="M716 147H1130M804 147L912 255H1092M732 39H805L889 123Q913 147 937 147M1080 147L1160 67"/>
+<use xlink:href="#route" stroke="#78dacc"/>
+<use xlink:href="#route" transform="translate(0 294) scale(1 -1)" stroke="#f8c478"/>
+</g>
+<use xlink:href="#point" x="720" y="147"/><use xlink:href="#point" x="895" y="73"/><use xlink:href="#point" x="969" y="147"/><use xlink:href="#point" x="1100" y="147"/>
+<g fill="#f8c478"><circle cx="895" cy="221" r="8"/><circle cx="804" cy="147" r="6"/><circle cx="1043" cy="147" r="7"/></g>
+<g stroke="#8de7de" fill="none" opacity=".4"><circle cx="1100" cy="147" r="26"/><circle cx="1100" cy="147" r="44"/></g>
+</svg>
